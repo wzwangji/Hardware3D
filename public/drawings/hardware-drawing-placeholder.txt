@@ -1,0 +1,3 @@
+Hardware drawing placeholder.
+
+Replace this file with product PDF drawings when real engineering files are available.
