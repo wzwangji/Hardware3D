@@ -1,4 +1,4 @@
-# 上海骏魁五金 3D 展示平台
+# 五金 3D 展示平台
 
 独立的 React + Vite + Three.js 五金产品 3D 展示平台，直接位于 `Hardware3D` 根目录。`3DCellForge-main` 仅作为参考项目保留，不参与当前应用构建。
 

@@ -8,7 +8,7 @@ export function TopNav({ searchTerm, onSearchChange, favoriteCount }) {
           <Box size={28} strokeWidth={2.4} />
         </div>
         <div>
-          <strong>上海骏魁</strong>
+          <strong>五金平台</strong>
           <span>五金 3D 展示平台</span>
         </div>
       </div>
